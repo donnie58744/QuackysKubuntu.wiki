@@ -1,7 +1,3 @@
-Here's your guide, cleaned up and restructured:
-
----
-
 # Setting Up Pterodactyl Panel Behind Nginx Proxy Manager (NPM)
 
 > **Note on `<npm_container_ip>`:** This IP can change on container restart. Consider using a Docker subnet range (e.g. `172.17.0.0/16`) instead of a specific IP in firewall rules and `TRUSTED_PROXIES` var in Pterodactyl's `.env` file.

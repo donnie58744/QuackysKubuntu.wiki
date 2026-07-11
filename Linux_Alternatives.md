@@ -1,0 +1,12 @@
+# Linux Alternatives
+
+| Windows                 | Linux               | Install                                                   | Notes                                                                                              |
+|-------------------------|---------------------|-----------------------------------------------------------|----------------------------------------------------------------------------------------------------|
+| Logitech G Hub (Wheel)  | Oversteer           | `flatpak install flathub io.github.berarma.Oversteer`                  | Lets you change steering wheel config                                                              |
+| Logitech G Hub (Mouse)  | Solaar        | `sudo nala install solaar`        | Lets you change mouse config.                                                                     |
+| Nvidia Shadow Play      | GPU screen recorder | `flatpak install flathub com.dec05eba.gpu_screen_recorder`  | For "Record that" feature, and simple screen recording/screenshots <br><br> **If you want AV1 encoding then you have to build from source**                                 |
+| Curse Forge (Minecraft) | Prism Launcher      | `flatpak install flathub org.prismlauncher.PrismLauncher`   | Lets you download mods and modpacks from Curseforge                                                |
+| Equalizer APO | Easy Effects      | `flatpak install flathub com.github.wwmm.easyeffects`   | Equalizer                                                |
+| MSI Afterburner (Overlay)| Goverlay           | `sudo nala install goverlay`                                | Overlay of system information <br> If using flatpak steam run these commands <br><br> Add `xdg-config/MangoHud:ro` To flatseal in the Steam filesystem section<br><br>`flatpak install flathub org.freedesktop.Platform.VulkanLayer.MangoHud` <br><br> `flatpak override --user --env=MANGOHUD=1 com.valvesoftware.Steam` <br><br> `sudo flatpak override --filesystem=xdg-config/MangoHud:ro` <br><br> Enable `Global Enable` in Goverlay                                                                    |
+| Vortex | Bottles with Vortex      | Read [Instructions](#Bottles-Steam-and-Vortex-Modding-Instructions) | Lets you download mods and modpacks from Vortex                                                |
+| Grand Perspective | Disk Usage Analyzer | ```flatpak install flathub org.gnome.baobab``` | Lets you see your disk space more easily. |

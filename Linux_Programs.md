@@ -38,7 +38,7 @@
 | SDRangel            | Read Compile Instructions [Here](https://github.com/f4exb/sdrangel/wiki/Compile-from-source-in-Linux)                             |   | All in one SDR program  |
 | Spotify             | `flatpak install flathub com.spotify.Client`                             | `flatpak` |   |
 | spotdl             | Read Instrcutions Below                             |   |   |
-| Steam               | `flatpak install flathub com.valvesoftware.Steam`     | `flatpak` | [Steam Flatpak Guide](Guides/Steam_Flatpak_Guide) |
+| Steam               | `flatpak install flathub com.valvesoftware.Steam`     | `flatpak` | [Steam Flatpak Guide](Steam_Flatpak_Guide) |
 | Typora | https://typora.io/#linux | `.deb` | Markdown Editor |
 | Visual Studio Code  | https://code.visualstudio.com/download | `.deb` |   |
 | VLC                 | `sudo nala install vlc`                                                  | `nala` |   |

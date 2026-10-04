@@ -1,4 +1,5 @@
 # Linux Programs
+
 | Linux               | Install |                             Package Manager                                       |                             Notes                                                                                              |
 |---------------------|---------------------------------------------|----------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
 | nala                | `sudo apt install nala`        | `apt`                                                           | apt but better                                                                |
@@ -6,7 +7,7 @@
 | flatpak             | `sudo nala install flatpak`        | `nala`                                                   | Package installer                                                         |
 | Balenca Etcher             | https://etcher.balena.io/#download-etcher | `.deb` | Creates Bootable USB's|
 | Bottles             | `flatpak install flathub com.usebottles.bottles` | `flatpak` | Run Windows applications |
-| Brave Browser | `curl -fsS https://dl.brave.com/install.sh` | `sh` | `curl` | Chromium based and blocks ads |
+| Brave Browser | `curl -fsS https://dl.brave.com/install.sh` | `sh` | `curl` |
 | Flatseal            | `flatpak install flathub com.github.tchx84.Flatseal` | `flatpak`                 | Package permission modifer GUI                          |
 | Discord             | `flatpak install flathub com.discordapp.Discord`                         | `flatpak` |  |
 | DSD-FME             | Read [Instructions](#DSD-FME)            |   | Digital Voice Decoder  |
@@ -21,7 +22,7 @@
 | Herioc Games Launcher             | `flatpak install flathub com.heroicgameslauncher.hgl`   | `flatpak` | Launcher for GOG, Epic, and Amazon Games  |
 | Jackett             | `sudo git clone https://github.com/Jackett/Jackett.git /usr/share/Jackett/`   |   |   |
 | Linux Gamemode      | Read [Instructions](#Linux-Gamemode) |   | Enables gamemode on Linux |
-| LSFG-VK | https://github.com/PancakeTAS/lsfg-vk | `.tar` | Loseless Frame Gen - Vulkan
+| LSFG-VK | https://github.com/PancakeTAS/lsfg-vk | `.tar` | Loseless Frame Gen - Vulkan|
 | LM Studio | https://lmstudio.ai/download | `.AppImage` | Lets you host LLMs from huggingface and other places |
 | NOAA-APT            | https://noaa-apt.mbernardi.com.ar/download.html | `.deb` | Decodes APT wav files  |
 | Overlayed | https://github.com/overlayeddev/overlayed/releases | `.AppImage` | Gives you voice activity overlay for Discord |
@@ -37,7 +38,7 @@
 | SDRangel            | Read Compile Instructions [Here](https://github.com/f4exb/sdrangel/wiki/Compile-from-source-in-Linux)                             |   | All in one SDR program  |
 | Spotify             | `flatpak install flathub com.spotify.Client`                             | `flatpak` |   |
 | spotdl             | Read Instrcutions Below                             |   |   |
-| Steam               | `flatpak install flathub com.valvesoftware.Steam`     | `flatpak` | Open Flatseal and add the location of external drives to the filesystem section of Steam, This makes it so steam can use those drives. |
+| Steam               | `flatpak install flathub com.valvesoftware.Steam`     | `flatpak` | [Steam Flatpak Guide](Guides/Steam_Flatpak_Guide) |
 | Typora | https://typora.io/#linux | `.deb` | Markdown Editor |
 | Visual Studio Code  | https://code.visualstudio.com/download | `.deb` |   |
 | VLC                 | `sudo nala install vlc`                                                  | `nala` |   |
